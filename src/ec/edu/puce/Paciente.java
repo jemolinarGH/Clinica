@@ -5,5 +5,10 @@ public class Paciente {
     // Atributos
     private String nombre;
     private String sintoma;
+
+    public Paciente(String nombre, String sintoma) {
+        this.nombre = nombre;
+        this.sintoma = sintoma;
+    }
    
 }
