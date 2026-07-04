@@ -10,5 +10,13 @@ public class Paciente {
         this.nombre = nombre;
         this.sintoma = sintoma;
     }
-   
+    // Métodos
+    public String getNombre() {
+        return nombre;
+    }
+
+    public String getSintoma() {
+        return sintoma;
+    }
 }
+  
