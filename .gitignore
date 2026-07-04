@@ -1,0 +1,14 @@
+# IntelliJ
+.idea/
+*.iml
+ 
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+target/
+ 
+# Sistema
+.DS_Store
+Thumbs.db
